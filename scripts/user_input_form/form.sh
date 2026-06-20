@@ -4,7 +4,7 @@ set -Eeuo pipefail
 IFS=$'\n\t'
 
 SCRIPT_NAME="$(basename "$0")"
-OUTPUT_FILE="$HOME/Journey/submissions.csv"
+OUTPUT_FILE="$HOME/Journey/shell-scripting/submissions.csv"
 MAX_ATTEMPTS=3
 
 mkdir -p "$(dirname "$OUTPUT_FILE")"
