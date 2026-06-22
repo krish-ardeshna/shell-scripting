@@ -32,7 +32,7 @@ log() {
 }
 
 trap 'die "Script failed at line $LINENO."' ERR
-trap cleanup EXIT
+# trap cleanup EXIT
 
 usage() {
     cat <<EOF
@@ -79,7 +79,7 @@ if [[ "$MODE" == "auto" ]]; then
     esac
 fi
 
-PROJECT_DIR="$HOME/Projects/$PROJECT_NAME"
+PROJECT_DIR="$HOME/Journey/Projects/$PROJECT_NAME"
 
 # --- Shared file generators ---------------
 write_gitignore_python() {
