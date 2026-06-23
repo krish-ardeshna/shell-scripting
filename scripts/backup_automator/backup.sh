@@ -8,7 +8,7 @@ SOURCE_DIR=""
 DEST_DIR=""
 RETAIN_COUNT=6
 DRY_RUN=false
-LOG_FILE="$HOME/Journey/shell-scripting/backup.log"
+LOG_FILE="$HOME/Journey/shell-scripting/scripts/backup_automator/backup.log"
 TIMESTAMP="$(date +%Y%m%d_%H%M%S)"
 
 mkdir -p "$(dirname "$LOG_FILE")"
@@ -149,4 +149,3 @@ main() {
 }
 
 main
-

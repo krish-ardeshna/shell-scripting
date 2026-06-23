@@ -1,0 +1,36 @@
+2026-06-19 14:52:08 - Backup started: /home/krish/test_source -> /home/krish/test_dest/test_source_20260619_145208.tar.gz
+2026-06-19 14:52:08 - Backup script completed
+2026-06-19 14:55:32 - Backup started: /home/krish/test_source -> /home/krish/test_dest/test_source_20260619_145532.tar.gz
+2026-06-19 14:55:32 - Backup completed successfully: /home/krish/test_dest/test_source_20260619_145532.tar.gz (4.0K)
+2026-06-19 14:55:32 - Backup script completed
+2026-06-19 14:58:47 - Backup started: /home/krish/test_source -> /home/krish/test_dest/test_source_20260619_145847.tar.gz
+2026-06-19 14:58:47 - Backup completed successfully: /home/krish/test_dest/test_source_20260619_145847.tar.gz (4.0K)
+2026-06-19 14:58:47 - Backup script completed
+2026-06-19 14:59:22 - Backup started: /home/krish/test_source -> /home/krish/test_dest/test_source_20260619_145922.tar.gz
+2026-06-19 14:59:22 - Backup completed successfully: /home/krish/test_dest/test_source_20260619_145922.tar.gz (4.0K)
+2026-06-19 14:59:22 - Backup script completed
+2026-06-19 14:59:23 - Backup started: /home/krish/test_source -> /home/krish/test_dest/test_source_20260619_145923.tar.gz
+2026-06-19 14:59:23 - Backup completed successfully: /home/krish/test_dest/test_source_20260619_145923.tar.gz (4.0K)
+2026-06-19 14:59:23 - Backup script completed
+2026-06-19 14:59:24 - Backup started: /home/krish/test_source -> /home/krish/test_dest/test_source_20260619_145924.tar.gz
+2026-06-19 14:59:24 - Backup completed successfully: /home/krish/test_dest/test_source_20260619_145924.tar.gz (4.0K)
+2026-06-19 14:59:24 - Backup script completed
+2026-06-19 14:59:25 - Backup started: /home/krish/test_source -> /home/krish/test_dest/test_source_20260619_145925.tar.gz
+2026-06-19 14:59:25 - Backup completed successfully: /home/krish/test_dest/test_source_20260619_145925.tar.gz (4.0K)
+2026-06-19 14:59:25 - Backup script completed
+2026-06-19 14:59:26 - Backup started: /home/krish/test_source -> /home/krish/test_dest/test_source_20260619_145926.tar.gz
+2026-06-19 14:59:26 - Backup completed successfully: /home/krish/test_dest/test_source_20260619_145926.tar.gz (4.0K)
+2026-06-19 14:59:26 - Rotated out old backup: /home/krish/test_dest/test_source_20260619_145532.tar.gz
+2026-06-19 14:59:26 - Backup script completed
+2026-06-19 14:59:27 - Backup started: /home/krish/test_source -> /home/krish/test_dest/test_source_20260619_145927.tar.gz
+2026-06-19 14:59:27 - Backup completed successfully: /home/krish/test_dest/test_source_20260619_145927.tar.gz (4.0K)
+2026-06-19 14:59:27 - Rotated out old backup: /home/krish/test_dest/test_source_20260619_145847.tar.gz
+2026-06-19 14:59:27 - Backup script completed
+2026-06-19 14:59:28 - Backup started: /home/krish/test_source -> /home/krish/test_dest/test_source_20260619_145928.tar.gz
+2026-06-19 14:59:28 - Backup completed successfully: /home/krish/test_dest/test_source_20260619_145928.tar.gz (4.0K)
+2026-06-19 14:59:28 - Rotated out old backup: /home/krish/test_dest/test_source_20260619_145922.tar.gz
+2026-06-19 14:59:28 - Backup script completed
+2026-06-19 14:59:29 - Backup started: /home/krish/test_source -> /home/krish/test_dest/test_source_20260619_145929.tar.gz
+2026-06-19 14:59:29 - Backup completed successfully: /home/krish/test_dest/test_source_20260619_145929.tar.gz (4.0K)
+2026-06-19 14:59:29 - Rotated out old backup: /home/krish/test_dest/test_source_20260619_145923.tar.gz
+2026-06-19 14:59:29 - Backup script completed

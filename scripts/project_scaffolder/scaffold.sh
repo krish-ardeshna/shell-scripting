@@ -11,7 +11,7 @@ STACK=""
 DRY_RUN=false
 INIT_GIT=false
 COMMIT_GIT=false
-LOG_FILE="$HOME/Journey/scripts/project_scaffolder/scaffold.log"
+LOG_FILE="$HOME/Journey/shell-scripting/scripts/project_scaffolder/scaffold.log"
 
 mkdir -p "$(dirname "$LOG_FILE")"
 
